@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumo Postal Map</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside id="panel" class="panel" hidden>
+        <header class="panel-head">
+            <div class="brand">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4Zm0 2.2 6 2.5v11.1l-6-2.5V6.2Z"/></svg>
+                <div>
+                    <h1>Map settings</h1>
+                    <p id="version">Lumo Postal Map</p>
+                </div>
+            </div>
+            <button class="icon-btn" data-action="close" title="Close (Esc)">
+                <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </header>
+
+        <div class="top-row">
+        <div class="status">
+            <div class="status-main">
+                <span class="phase-dot" id="phase-dot"></span>
+                <span id="status-text">Showing the day map</span>
+                <span class="dirty" id="dirty" hidden>Unsaved preview</span>
+            </div>
+            <div class="status-sub" id="status-sub"></div>
+        </div>
+
+        <div class="preview-row">
+            <span class="label">Preview <em>only you</em></span>
+            <div class="seg small" data-preview>
+                <button data-value="">Live</button>
+                <button data-value="day">Day</button>
+                <button data-value="night">Night</button>
+            </div>
+        </div>
+        </div>
+
+        <div class="scroll">
+            <section>
+                <h2>Map</h2>
+                <div class="cards" data-key="map">
+                    <button class="card" data-value="standard">
+                        <span class="thumb thumb-standard"></span>
+                        <span class="card-title">Standard</span>
+                        <span class="card-sub">Clean 3D map</span>
+                    </button>
+                    <button class="card" data-value="postals" data-pack="postals">
+                        <span class="thumb thumb-postals"><i>8063</i><i>8157</i></span>
+                        <span class="card-title">Postals</span>
+                        <span class="card-sub" data-missing="Postal pack not installed">With postal codes</span>
+                    </button>
+                    <button class="card" data-value="streets" data-pack="streets">
+                        <span class="thumb thumb-streets"><b>Vinewood Blvd</b></span>
+                        <span class="card-title">Street names</span>
+                        <span class="card-sub" data-missing="Street pack not installed">With street names</span>
+                    </button>
+                    <button class="card" data-value="all" data-pack="all">
+                        <span class="thumb thumb-all"><b>Vinewood Blvd</b><i>8063</i><i>8157</i></span>
+                        <span class="card-title">Postals + streets</span>
+                        <span class="card-sub" data-missing="Pack not installed">Codes and street names</span>
+                    </button>
+                </div>
+            </section>
+
+            <section>
+                <h2>Day &amp; night</h2>
+                <div class="seg" data-key="cycle">
+                    <button data-value="auto">Follow clock</button>
+                    <button data-value="day">Always day</button>
+                    <button data-value="night">Always night</button>
+                </div>
+                <div class="grid2" data-show-when="cycle=auto">
+                    <label class="field">
+                        <span>Night starts</span>
+                        <select data-key="nightStart" data-hours></select>
+                    </label>
+                    <label class="field">
+                        <span>Day starts</span>
+                        <select data-key="dayStart" data-hours></select>
+                    </label>
+                </div>
+                <label class="toggle">
+                    <span>
+                        Players can switch for themselves
+                        <small data-cmd="player">/minimap day | night | auto</small>
+                    </span>
+                    <input type="checkbox" data-key="playerToggle"><i></i>
+                </label>
+            </section>
+
+            <section>
+                <h2>Cayo Perico</h2>
+                <label class="toggle">
+                    <span>Show Cayo Perico<small>On the radar and pause map, day and night</small></span>
+                    <input type="checkbox" data-key="cayo"><i></i>
+                </label>
+                <label class="toggle">
+                    <span>Travel to the island<small>Loads Cayo's buildings, ground and roads when a player gets close</small></span>
+                    <input type="checkbox" data-key="cayoWorld"><i></i>
+                </label>
+            </section>
+
+            <section>
+                <h2>Minimap</h2>
+                <label class="toggle">
+                    <span>Solid round radar<small>Stops the game world showing through the round radar</small></span>
+                    <input type="checkbox" data-key="radarBacking"><i></i>
+                </label>
+                <label class="toggle">
+                    <span>Solid square radar<small>Stops the game world showing through the square radar</small></span>
+                    <input type="checkbox" data-key="radarBackingSquare"><i></i>
+                </label>
+            </section>
+
+        </div>
+
+        <footer class="panel-foot">
+            <button class="link" data-action="reset">Reset to defaults</button>
+            <div class="foot-right">
+                <button class="btn ghost" data-action="discard">Discard</button>
+                <button class="btn primary" data-action="save">Save for everyone</button>
+            </div>
+        </footer>
+    </aside>
+
+    <script src="app.js"></script>
+</body>
+</html>

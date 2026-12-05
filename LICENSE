@@ -1,0 +1,91 @@
+Lumo Postal Map - Day & Night
+Copyright (c) 2026 Lumo (https://lumo-server.tebex.io/)
+Source: https://github.com/lumo073/lumo-postalmap
+
+Lumo Free Licence (free to use, change and share; not for sale)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this resource, to use, copy, modify, merge and share it, and to run it on any
+number of FiveM / RedM servers, including servers that take donations or sell
+in-game items, subject to the following conditions:
+
+1. No selling. You may not sell this resource or any edited version of it,
+   bundle it into a paid product, put it behind a paywall, a Tebex package,
+   a Patreon tier or any other payment, or charge for downloading it.
+2. Shared copies stay free and open. If you share this resource or an edited
+   version, share it for free, with its full source, under this same licence.
+3. Keep the credits. Keep this licence, the copyright notices and the Credits
+   section of README.md in every copy. Link to the original:
+   https://github.com/lumo073/lumo-postalmap or https://lumo-server.tebex.io/
+4. Do not present an edited copy as the original or as made by Lumo.
+
+THE RESOURCE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE RESOURCE OR ITS USE.
+
+This licence covers Lumo's work: the map redesign, the night and street tile
+sets, the Cayo Perico night map, the settings panel, the day/night system and
+the Lua/JS code. Parts made by others stay under their own MIT licences,
+reproduced below; the conditions above do not limit what those licences allow
+for those parts on their own.
+
+--------------------------------------------------------------------------------
+Third-party notice
+
+The original minimap resource this is built on is neen-atlasmap
+(https://github.com/NeenGame/neen-atlasmap), itself based on the Atlas colored map
+(https://www.gta5-mods.com/misc/atlas-colored-map-16k-that-also-works-in-radar).
+It is distributed under the following licence:
+
+MIT License
+
+Copyright (c) 2023 NeenGame
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+Third-party notice
+
+The postal code positions printed on the postal map tiles come from new-postals.json of
+nearest-postal
+(https://github.com/DevBlocky/nearest-postal), distributed under the following licence:
+
+MIT License
+
+Copyright (c) 2019 BlockBa5her
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
